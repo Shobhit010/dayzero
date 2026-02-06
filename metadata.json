@@ -1,0 +1,5 @@
+{
+  "name": "DAYZERO",
+  "description": "A minimal, builder-first progress tracker for public challenges like 100 Days of Code or Shipping Daily.",
+  "requestFramePermissions": []
+}
